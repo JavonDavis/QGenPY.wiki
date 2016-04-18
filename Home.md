@@ -8,5 +8,5 @@
 
 
 ## What is QGen?
-<p>Glad you asked! QGen is a quiz generator which produces a file to be used with Moodle.</p>
+<p>Glad you asked! QGen is a quiz generator which produces questions in a variety of formats.</p>
 <p>What QGen allows you to do is to fill in a form with parameters relating to what you want generated in your quiz.</p>
