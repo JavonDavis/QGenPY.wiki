@@ -1,7 +1,7 @@
 QGen is available through PyPi. So first let's get that with
 
 ```Bash
-pip install QGen 
+pip install qgen 
 ```
 
 Next, lets think about the types of question we'd like to generate some instances of. Let's start with something simple just to demonstrate how to use QGen. Imagine you're teaching an elementary math class with about 20 students and for their homework you'd like to test how well your students can add two numbers. The question might look like this 
