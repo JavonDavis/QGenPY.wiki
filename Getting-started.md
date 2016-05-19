@@ -17,9 +17,9 @@ Okay, so now we have somewhat of an idea of how we'd make our template.
 A template for QGen is just a YAML file, so let's start by creating that file and name it say test.yml. 
 First tag will be to name the question, let's call it SimpleAddition and the answer is going to be a number so let's set the type to numerical and let's also give it a reasonable title as well. So the file looks like this now 
 
-`SimpleAddition:
+```SimpleAddition:
     title:'Simple addition question ' 
-    type:'numerical'`
+    type:'numerical'```
 
 We also know what we want in the body of the question do let's put that in
 
