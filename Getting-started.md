@@ -68,7 +68,7 @@ Now, let's talk about what the answer for each instance of the question should l
 
 In qgen any text within $ tags are evaluated as Python code. So we need to evaluate the sum of {num1} and {num2} in Python, simply its just {num1} + {num2} but to have it evaluated we enclose as follows  ${num1} + {num2}$. So now we add this to the file
 
-```
+```YAML
 SimpleAddition:
   title:'Simple addition question ' 
   type:'numerical'
@@ -89,3 +89,7 @@ SimpleAddition:
 
 We now have a complete file that can be used to generate a large number of questions. Now save this file and let's get back to Python
 
+Open up a python console and then import qgen as follows:
+
+```
+```
