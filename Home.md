@@ -7,4 +7,4 @@
 
 ## What is QGen?
 <p>QGen is a question generator which produces questions in a variety of formats based on your specifications.</p>
-<p>What QGen allows you to do is specify a template for how you want a question to look, specify some parameters, define how these parameters should behave and then ask QGen to generate as much questions as you need! QGen will then give its best effort to give you that amount of questions.(We'll go deeper into what I mean by best effort later)</p>
+<p>QGen allows you to specify a template for how you want a question to look, specify some parameters, define how these parameters should behave and then ask QGen to generate as much questions as you need! QGen will then give its best effort to give you that amount of questions.(We'll go deeper into what I mean by best effort later)</p>
