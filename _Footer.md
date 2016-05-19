@@ -1,1 +1,1 @@
-QGen
+QGen - Open source question generation
