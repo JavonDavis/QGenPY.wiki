@@ -1,12 +1,10 @@
 # Welcome to the QGen wiki!
 
-* Have you ever used a Moodle instance to set some quizzes?
-* Have you ever drawn a blank on which question to construct next?
-* Have you ever worried about students **cheating** by sharing their answers?
+* Have you ever wanted a large bank of questions to choose from when building assessments for your students?
 
-**Then QGen is for you!**
+**QGen will help you build it**
 
 
 ## What is QGen?
-<p>Glad you asked! QGen is a quiz generator which produces questions in a variety of formats.</p>
-<p>What QGen allows you to do is to fill in a form with parameters relating to what you want generated in your quiz.</p>
+<p>QGen is a question generator which produces questions in a variety of formats based on your specifications.</p>
+<p>What QGen allows you to do is specify a template for how you want a question to look, specify some parameters, define how these parameters should behave and then ask QGen to generate as much questions as you need! QGen will then give its best effort to give you that amount of questions.(We'll go deeper into what I mean by best effort later)</p>
