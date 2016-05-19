@@ -19,15 +19,17 @@ First tag will be to name the question, let's call it SimpleAddition and the ans
 
 ```SimpleAddition:
     title:'Simple addition question ' 
-    type:'numerical'```
+    type:'numerical' 
+```
 
 We also know what we want in the body of the question do let's put that in
 
-`SimpleAddition:
+```SimpleAddition:
     title:'Simple addition question ' 
     type:'numerical'
     body: >
-           What is {some number} + {some number}`
+           What is {some number} + {some number}
+```
 
 Braces are used in qgen to replace parameters with values, only thing is no spaces are allowed so let's fix that a bit 
 
