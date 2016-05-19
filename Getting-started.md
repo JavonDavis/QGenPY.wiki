@@ -17,31 +17,36 @@ Okay, so now we have somewhat of an idea of how we'd make our template.
 A template for QGen is just a YAML file, so let's start by creating that file and name it say test.yml. 
 First tag will be to name the question, let's call it SimpleAddition and the answer is going to be a number so let's set the type to numerical and let's also give it a reasonable title as well. So the file looks like this now 
 
-```SimpleAddition:
-    title:'Simple addition question ' 
-    type:'numerical' 
+```
+SimpleAddition:
+  title:'Simple addition question ' 
+  type:'numerical' 
 ```
 
 We also know what we want in the body of the question do let's put that in
 
-```SimpleAddition:
-    title:'Simple addition question ' 
-    type:'numerical'
-    body: >
-           What is {some number} + {some number}
+```
+SimpleAddition:
+  title:'Simple addition question ' 
+  type:'numerical'
+  body: >
+          What is {some number} + {some number}
 ```
 
 Braces are used in qgen to replace parameters with values, only thing is no spaces are allowed so let's fix that a bit 
 
-`SimpleAddition:
-    title:'Simple addition question ' 
-    type:'numerical'
-    body: >
-           What is {num1} + {num2}?`
+```
+SimpleAddition:
+  title:'Simple addition question ' 
+  type:'numerical'
+  body: >
+          What is {num1} + {num2}?
+```
 
 Now we need to define how to replace {num1} and {num2} on each instance of the question. qgen does that by using a params tag, under params you would name the parameter and specify what generator is to be used. 
 
-`SimpleAddition:
+```
+SimpleAddition:
   title:'Simple addition question ' 
   type:'numerical'
   body: >
@@ -54,7 +59,8 @@ Now we need to define how to replace {num1} and {num2} on each instance of the q
     num2:
       randint:
         start: 1
-        end:100`
+        end:100
+```
 
 In this case the generator used is randint, randint is a built in generator in qgen that generates a random integer within a given range which is defined through named parameters start and end (inclusive).
 
@@ -62,7 +68,8 @@ Now, let's talk about what the answer for each instance of the question should l
 
 In qgen any text within $ tags are evaluated as Python code. So we need to evaluate the sum of {num1} and {num2} in Python, simply its just {num1} + {num2} but to have it evaluated we enclose as follows  ${num1} + {num2}$. So now we add this to the file
 
-`SimpleAddition:
+```
+SimpleAddition:
   title:'Simple addition question ' 
   type:'numerical'
   body: >
@@ -77,7 +84,8 @@ In qgen any text within $ tags are evaluated as Python code. So we need to evalu
         start: 1
         end:100
   answer:
-    -'${num1} + {num2}$'`
+    -'${num1} + {num2}$'
+```
 
 We now have a complete file that can be used to generate a large number of questions. Now save this file and let's get back to Python
 
