@@ -1,3 +1,5 @@
+All the possible tags currently available in a YAML configuration file
+
 ```YAML
 QuestionTitle:
   title: 'title'
